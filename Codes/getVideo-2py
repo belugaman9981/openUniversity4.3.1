@@ -1,4 +1,5 @@
 import requests as req
+from bs4 import BeautifulSoup as bs4
 
 serverUrl = "https://kaka.china-mt.org/"
 
@@ -11,3 +12,7 @@ headers = {
 url  = "https://kaka.china-mt.org/anime/54628/"
 html = req.get(url, headers=headers).text
 print(html)
+
+soup = bs4(html, "html.parser")
+
+soup.find('div', class_="moveuel").find_all('a')
