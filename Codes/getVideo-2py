@@ -13,13 +13,14 @@ url  = "https://kaka.china-mt.org/anime/54628/"
 html = req.get(url, headers=headers).text
 print(html)
 
-soup = bs4(html, "html.parser")
+soup = bs4(html, 'html.parser')
 
-movUrls = soup.find('div', class_="moveuel").find_all('a')
-movUrl  = []
+movUrls = soup.find('div', class_='movurl').find_all('a')
+
+movUrl = []
 
 for u in movUrls:
-    movUrl.append(u.get('href'))
+    movUrl.append(u.get("href"))
 
 for index, item in enumerate(movUrl):
     movUrl[index] = serverUrl + item
