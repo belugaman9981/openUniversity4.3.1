@@ -8,6 +8,6 @@ headers = {
     
 }
 
-url  = "https://www.kakadm.com/anime/2683/"
+url  = "https://kaka.china-mt.org/anime/54628/"
 html = req.get(url, headers=headers).text
 print(html)
