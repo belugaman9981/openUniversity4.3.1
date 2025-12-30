@@ -15,4 +15,4 @@ print(html)
 
 soup = bs4(html, "html.parser")
 
-soup.find('div', class_="moveuel").find_all('a')
+movUrls = soup.find('div', class_="moveuel").find_all('a')
